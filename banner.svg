@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Shubham Kumar - B.Tech CSE, Machine Learning and Data Analytics">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="round">
+      <rect width="1200" height="300" rx="0"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+
+    <!-- decorative grid -->
+    <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1">
+      <path d="M0 60 H1200 M0 120 H1200 M0 180 H1200 M0 240 H1200"/>
+      <path d="M100 0 V300 M300 0 V300 M500 0 V300 M700 0 V300 M900 0 V300 M1100 0 V300"/>
+    </g>
+
+    <!-- soft circles -->
+    <circle cx="1080" cy="50" r="150" fill="#60a5fa" fill-opacity="0.16"/>
+    <circle cx="1110" cy="250" r="110" fill="#a78bfa" fill-opacity="0.18"/>
+    <circle cx="120" cy="270" r="120" fill="#22d3ee" fill-opacity="0.12"/>
+    <circle cx="60" cy="40" r="70" fill="#818cf8" fill-opacity="0.16"/>
+
+    <!-- accent bar -->
+    <rect x="520" y="56" width="160" height="6" rx="3" fill="url(#bar)"/>
+
+    <!-- name -->
+    <text x="600" y="140" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff" letter-spacing="1">Shubham Kumar</text>
+
+    <!-- role -->
+    <text x="600" y="188" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="500" fill="#c7d2fe">B.Tech CSE  &#183;  Machine Learning &amp; Data Analytics</text>
+
+    <!-- skills -->
+    <text x="600" y="232" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#93c5fd" letter-spacing="0.5">Python  &#183;  scikit-learn  &#183;  pandas  &#183;  NumPy  &#183;  Jupyter</text>
+  </g>
+</svg>
