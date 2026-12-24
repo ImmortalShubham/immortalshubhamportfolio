@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Kumar — Data Science &amp; Machine Learning Portfolio</title>
+  <meta name="description" content="Portfolio of Shubham Kumar, third-year B.Tech CSE (Data Science) student at Lovely Professional University. Machine learning, data analytics and Power BI projects in Python, SQL and Java." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3ESK%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Shubham Kumar home">SK<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certificates</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let's talk</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+        <span class="grid-lines"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill reveal"><i class="pulse"></i> Open to internships &amp; collaborations</span>
+
+          <h1 class="hero-title reveal" style="--d:.08s">
+            Hi, I'm <span class="accent">Shubham Kumar</span>
+          </h1>
+
+          <h2 class="hero-type reveal" style="--d:.16s">
+            <span class="type-prefix">I am a</span>
+            <span class="typed" id="typed" aria-live="polite"></span><span class="caret" aria-hidden="true"></span>
+          </h2>
+
+          <p class="hero-text reveal" style="--d:.24s">
+            Third-year B.Tech Computer Science and Engineering student at
+            <strong>Lovely Professional University</strong>, focused on <strong>Data Science</strong>.
+            I build machine learning, analytics and business intelligence projects with
+            <strong>Python, SQL and Power BI</strong>.
+          </p>
+
+          <div class="hero-actions reveal" style="--d:.32s">
+            <a href="#projects" class="btn btn-primary">
+              View my projects
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://immortalshubhamportfolio-zf0q4e.freebuff.site/Shubham-Kumar-CV.pdf" target="_blank" rel="noopener" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+
+          <div class="hero-stats reveal" style="--d:.4s">
+            <div class="stat">
+              <span class="stat-num"><span class="count" data-target="8.2" data-decimals="1">0</span></span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num"><span class="count" data-target="5">0</span>+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num"><span class="count" data-target="3">0</span></span>
+              <span class="stat-label">Certificates</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num"><span class="count" data-target="93.38" data-decimals="2">0</span>%</span>
+              <span class="stat-label">Best model accuracy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.2s">
+          <div class="monogram-card" id="tiltCard">
+            <div class="monogram-top">
+              <span class="monogram">SK</span>
+              <span class="available"><i class="pulse"></i> Available for projects</span>
+            </div>
+            <h3>Shubham Kumar</h3>
+            <p class="role">B.Tech CSE · Data Science</p>
+            <ul class="monogram-list">
+              <li><span>University</span><strong>Lovely Professional University</strong></li>
+              <li><span>Year</span><strong>3rd Year (2024 – 2028)</strong></li>
+              <li><span>Location</span><strong>Phagwara, Punjab, India</strong></li>
+              <li><span>Focus</span><strong>ML, Analytics &amp; BI</strong></li>
+            </ul>
+            <div class="monogram-foot">
+              <a href="https://www.linkedin.com/in/meet-shubhamkr/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+              <a href="https://x.com/MortalShubham" target="_blank" rel="noopener" aria-label="X">𝕏</a>
+              <a href="https://github.com/ImmortalShubham" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+              <a href="mailto:shubhamkumar943150@gmail.com" aria-label="Email">@</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container banner-wrap reveal" style="--d:.45s">
+        <div class="banner-frame" id="bannerFrame">
+          <img src="banner.svg" alt="Shubham Kumar — B.Tech CSE, Machine Learning and Data Analytics" width="1200" height="300" />
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+        <span class="mouse"><span class="wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 — About me</span>
+          <h2>Turning raw data into <span class="accent">clear decisions</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="lead reveal">
+              I am Shubham Kumar, a third-year B.Tech Computer Science and Engineering (Data Science)
+              student at Lovely Professional University, Phagwara, Punjab. My focus is
+              <strong>machine learning, predictive analytics and data visualization</strong>.
+            </p>
+            <p class="reveal" style="--d:.08s">
+              I build end-to-end projects with Python, SQL, Power BI and Java. My
+              <strong>Loan Default Risk Prediction</strong> project compares five classifiers on 32,581 loan
+              records and reaches <strong>93.38% accuracy</strong> with Random Forest. My
+              <strong>IPL Intelligence Engine</strong> analyses 260,920 ball-by-ball deliveries across 13 seasons
+              and comes with a deployed interactive website.
+            </p>
+            <p class="reveal" style="--d:.16s">
+              I like clean data, honest evaluation and results that are easy to explain.
+              I am open to internships, collaborations and data projects.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight reveal" style="--d:.1s">
+                <span class="highlight-icon">🎓</span>
+                <div>
+                  <strong>Data Science focus</strong>
+                  <span>ML, analytics &amp; business intelligence</span>
+                </div>
+              </div>
+              <div class="highlight reveal" style="--d:.18s">
+                <span class="highlight-icon">🏆</span>
+                <div>
+                  <strong>CGPA 8.2</strong>
+                  <span>B.Tech CSE, LPU</span>
+                </div>
+              </div>
+              <div class="highlight reveal" style="--d:.26s">
+                <span class="highlight-icon">📜</span>
+                <div>
+                  <strong>3 certificates</strong>
+                  <span>2 Oracle, 1 Microsoft</span>
+                </div>
+              </div>
+              <div class="highlight reveal" style="--d:.34s">
+                <span class="highlight-icon">🌐</span>
+                <div>
+                  <strong>English &amp; German</strong>
+                  <span>Professional &amp; limited working</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="facts-card reveal" style="--d:.12s">
+            <h3>Quick facts</h3>
+            <ul class="facts">
+              <li><span>Education</span><strong>B.Tech CSE (Data Science)</strong></li>
+              <li><span>University</span><strong>Lovely Professional University</strong></li>
+              <li><span>Year</span><strong>3rd Year (2024 – 2028)</strong></li>
+              <li><span>CGPA</span><strong>8.2</strong></li>
+              <li><span>Location</span><strong>Phagwara, Punjab, India</strong></li>
+              <li><span>Focus</span><strong>ML, Analytics, Power BI</strong></li>
+              <li><span>Languages</span><strong>English, German</strong></li>
+            </ul>
+            <a href="https://immortalshubhamportfolio-zf0q4e.freebuff.site/Shubham-Kumar-CV.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+              Download CV
+            </a>
+            <a href="mailto:shubhamkumar943150@gmail.com" class="btn btn-ghost btn-full">Say hello</a>
+          </aside>
+        </div>
+
+        <div class="edu-timeline">
+          <h3 class="timeline-title reveal">Education</h3>
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <span class="timeline-dot"></span>
+              <span class="timeline-date">Aug 2024 — Present</span>
+              <h4>B.Tech, Computer Science and Engineering (Data Science)</h4>
+              <p>Lovely Professional University, Phagwara, Punjab · <strong>CGPA 8.2</strong></p>
+            </div>
+            <div class="timeline-item reveal" style="--d:.08s">
+              <span class="timeline-dot"></span>
+              <span class="timeline-date">Apr 2022 — May 2023</span>
+              <h4>Intermediate</h4>
+              <p>Kendriya Vidyalaya Tatanagar, Jamshedpur, Jharkhand · <strong>82.4%</strong></p>
+            </div>
+            <div class="timeline-item reveal" style="--d:.16s">
+              <span class="timeline-dot"></span>
+              <span class="timeline-date">Apr 2020 — May 2021</span>
+              <h4>Matriculation</h4>
+              <p>Kendriya Vidyalaya Tatanagar, Jamshedpur, Jharkhand · <strong>94.4%</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="achievements-block">
+          <h3 class="timeline-title reveal">Achievements</h3>
+          <div class="achievements-grid">
+            <article class="achievement reveal">
+              <span class="highlight-icon">🏅</span>
+              <div>
+                <span class="timeline-date">Aug 2026</span>
+                <h4>50 Days Badge on LeetCode</h4>
+                <p>Earned for consistent daily problem-solving practice.</p>
+              </div>
+            </article>
+            <article class="achievement reveal" style="--d:.1s">
+              <span class="highlight-icon">🏆</span>
+              <div>
+                <span class="timeline-date">Sep 2025</span>
+                <h4>Top 10 at Hack-a-Throne 1.0</h4>
+                <p>Ranked Top 10 at Hack-a-Throne 1.0, a 36-hour hackathon by AIESEC Jalandhar and GeeksforGeeks.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 — Skills</span>
+          <h2>My <span class="accent">tech stack</span></h2>
+          <p class="section-sub">Tools I use to clean data, train models, build dashboards and show results.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">💻</div>
+            <h3>Languages</h3>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">SQL</span>
+              <span class="chip">C++</span>
+              <span class="chip">Java</span>
+              <span class="chip">Data Structures &amp; Algorithms</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="--d:.06s">
+            <div class="skill-icon">🤖</div>
+            <h3>AI / Machine Learning</h3>
+            <div class="chips">
+              <span class="chip">Machine Learning</span>
+              <span class="chip">Model Training</span>
+              <span class="chip">NumPy</span>
+              <span class="chip">pandas</span>
+              <span class="chip">scikit-learn</span>
+              <span class="chip">TensorFlow</span>
+              <span class="chip">PyTorch</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="--d:.12s">
+            <div class="skill-icon">📊</div>
+            <h3>Visualization &amp; BI</h3>
+            <div class="chips">
+              <span class="chip">Power BI</span>
+              <span class="chip">DAX</span>
+              <span class="chip">Power Query</span>
+              <span class="chip">Matplotlib</span>
+              <span class="chip">Seaborn</span>
+              <span class="chip">Excel</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="--d:.18s">
+            <div class="skill-icon">🌐</div>
+            <h3>Web</h3>
+            <div class="chips">
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Streamlit</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="--d:.24s">
+            <div class="skill-icon">⚙️</div>
+            <h3>Tools &amp; Platforms</h3>
+            <div class="chips">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">Jupyter</span>
+              <span class="chip">SciPy</span>
+              <span class="chip">Maven</span>
+              <span class="chip">Java Swing</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="--d:.3s">
+            <div class="skill-icon">🧠</div>
+            <h3>Soft Skills</h3>
+            <div class="chips">
+              <span class="chip">Problem Solving</span>
+              <span class="chip">Analytical Thinking</span>
+              <span class="chip">Teamwork</span>
+              <span class="chip">Leadership</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 — Projects</span>
+          <h2>Things I have <span class="accent">built</span></h2>
+          <p class="section-sub">Machine learning, data analysis, business intelligence and web projects. All code is on GitHub.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card featured wide reveal">
+            <div class="project-top">
+              <span class="project-tag">Featured</span>
+              <span class="project-idx">01</span>
+            </div>
+            <h3>Loan Default Risk Prediction</h3>
+            <p class="project-date">Jun 2026 – Jul 2026</p>
+            <p>
+              Predicts loan default risk with five supervised machine learning models on the Credit Risk
+              Dataset (32,581 loan records). The pipeline covers data cleaning, preprocessing,
+              exploratory data analysis (EDA) and feature engineering. Models are compared on
+              classification metrics, and class imbalance is handled to improve default detection.
+            </p>
+            <div class="metrics">
+              <div><strong>93.38%</strong><span>Accuracy</span></div>
+              <div><strong>0.827</strong><span>F1-score</span></div>
+              <div><strong>5</strong><span>Models compared</span></div>
+            </div>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">pandas</span>
+              <span class="chip">NumPy</span>
+              <span class="chip">Matplotlib</span>
+              <span class="chip">Seaborn</span>
+              <span class="chip">scikit-learn</span>
+              <span class="chip">Jupyter Notebook</span>
+            </div>
+            <a href="https://github.com/ImmortalShubham/Loan-Default-Risk-Prediction" target="_blank" rel="noopener" class="project-link">
+              View repository
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project-card reveal" style="--d:.08s">
+            <div class="project-top">
+              <span class="project-tag stars">★ 18 stars</span>
+              <span class="project-idx">02</span>
+            </div>
+            <h3>IPL Intelligence Engine</h3>
+            <p class="project-date">Sep 2026 – Oct 2026</p>
+            <p>
+              Data science pipeline analysing 260,920 IPL ball-by-ball deliveries across 13 seasons
+              (2008–2020), with data cleaning, feature engineering, exploratory and statistical analysis.
+              Linear Regression and Welch's t-test quantify scoring trends and compare Powerplay and
+              Death overs (p &lt; 0.0001). Includes 12 visualizations and a deployed interactive website.
+            </p>
+            <div class="metrics">
+              <div><strong>260,920</strong><span>Deliveries</span></div>
+              <div><strong>13</strong><span>Seasons</span></div>
+              <div><strong>12</strong><span>Visualizations</span></div>
+            </div>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">pandas</span>
+              <span class="chip">SciPy</span>
+              <span class="chip">scikit-learn</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">JavaScript</span>
+            </div>
+            <a href="https://github.com/ImmortalShubham/IPL-Intelligence-Engine" target="_blank" rel="noopener" class="project-link">
+              View repository
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project-card reveal" style="--d:.16s">
+            <div class="project-top">
+              <span class="project-tag">Power BI</span>
+              <span class="project-idx">03</span>
+            </div>
+            <h3>India Digital Payments Analysis Dashboard</h3>
+            <p class="project-date">Jan 2026 – May 2026</p>
+            <p>
+              Interactive Power BI dashboard analysing 25,000+ RBI records from 2020–2026. Tracks
+              transaction volumes, values, market shares and year-on-year growth with DAX measures and
+              Power Query. It shows UPI as the dominant payment system with over 80% of transaction
+              volume.
+            </p>
+            <div class="metrics">
+              <div><strong>25,000+</strong><span>RBI records</span></div>
+              <div><strong>2020–2026</strong><span>Period</span></div>
+              <div><strong>80%+</strong><span>UPI volume share</span></div>
+            </div>
+            <div class="chips">
+              <span class="chip">Power BI</span>
+              <span class="chip">DAX</span>
+              <span class="chip">Power Query</span>
+              <span class="chip">Data Visualization</span>
+              <span class="chip">Financial Data Analysis</span>
+            </div>
+            <a href="https://github.com/ImmortalShubham/India-Digital-Payments-Analysis-Dashboard-" target="_blank" rel="noopener" class="project-link">
+              View repository
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project-card reveal" style="--d:.08s">
+            <div class="project-top">
+              <span class="project-tag">Java</span>
+              <span class="project-idx">04</span>
+            </div>
+            <h3>DateTime Utility Library &amp; Event Scheduler</h3>
+            <p class="project-date">Jun 2026 – Jul 2026 · CipherSchools training</p>
+            <p>
+              Java 17 desktop tool built with Java Swing and Maven. It implements event creation and
+              management, search and filtering, configurable background reminders, time and age
+              calculations, and local file-based data persistence. It scored <strong>9/10</strong> in the
+              project evaluation.
+            </p>
+            <div class="chips">
+              <span class="chip">Java</span>
+              <span class="chip">Java Swing</span>
+              <span class="chip">Maven</span>
+              <span class="chip">OOP</span>
+              <span class="chip">File Handling</span>
+            </div>
+            <a href="https://github.com/ImmortalShubham/Date-Time-Utility-Library" target="_blank" rel="noopener" class="project-link">
+              View repository
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project-card reveal" style="--d:.16s">
+            <div class="project-top">
+              <span class="project-tag">Web</span>
+              <span class="project-idx">05</span>
+            </div>
+            <h3>GeeksForGeeks Student Network Hub</h3>
+            <p>
+              Student community website for GeeksforGeeks built with HTML, CSS and JavaScript.
+              Shares coding resources, event updates and networking pages.
+            </p>
+            <div class="chips">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Web Design</span>
+            </div>
+            <a href="https://github.com/ImmortalShubham/GeeksForGeeks-Student-Network-Hub" target="_blank" rel="noopener" class="project-link">
+              View repository
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="more-repos reveal">
+          <a href="https://github.com/ImmortalShubham?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost">
+            See all repositories on GitHub
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAINING ============ -->
+    <section class="section section-alt" id="training">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 — Training</span>
+          <h2>Technical <span class="accent">training</span></h2>
+        </div>
+
+        <article class="training-card reveal">
+          <div class="training-head">
+            <div>
+              <h3>CipherSchools Technical Training Program Certificate</h3>
+              <p class="project-date">Jun 2026 – Jul 2026</p>
+            </div>
+            <span class="project-tag stars">Scored 9/10</span>
+          </div>
+          <ul class="training-list">
+            <li>Completed a structured technical training program through CipherSchools, with mentor-led classes, weekly assessments, a mandatory final assessment, industry sessions and hands-on project development.</li>
+            <li>Built a <strong>DateTime Utility Library &amp; Event Scheduler</strong> in Java 17 with Java Swing and Maven. It covers event creation and management, search and filtering, configurable background reminders, time and age calculations and local file-based data persistence.</li>
+            <li>Scored <strong>9/10</strong> in the project evaluation.</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">Java</span>
+            <span class="chip">Java Swing</span>
+            <span class="chip">Maven</span>
+            <span class="chip">Object-Oriented Programming</span>
+            <span class="chip">File Handling</span>
+            <span class="chip">Event Scheduling</span>
+            <span class="chip">Problem Solving</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">05 — Certifications</span>
+          <h2>Certificates &amp; <span class="accent">credentials</span></h2>
+          <p class="section-sub">Oracle and Microsoft certifications. The Oracle certificates have public verification links.</p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <div class="cert-badge">ORACLE</div>
+            <h3>Oracle Data Platform 2025 Certified Foundations Associate</h3>
+            <p class="cert-meta">Oracle · May 2026</p>
+            <p class="cert-id">Credential ID: 103032606OCI25DCFA</p>
+            <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=238CB8FC7E15C4B2CFA0BE9408410A035768D3EB76B8741F508D9C58A6E69E37" target="_blank" rel="noopener" class="project-link">
+              Verify certificate
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="cert-card reveal" style="--d:.08s">
+            <div class="cert-badge ms">MICROSOFT</div>
+            <h3>Power BI for Beginners</h3>
+            <p class="cert-meta">Microsoft &amp; Simplilearn SkillUp · January 2026</p>
+            <p class="cert-id">Certificate of completion</p>
+            <a href="https://immortalshubhamportfolio-zf0q4e.freebuff.site/Shubham-Kumar-CV.pdf" target="_blank" rel="noopener" class="project-link">
+              See in my CV
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+            </a>
+          </article>
+
+          <article class="cert-card reveal" style="--d:.16s">
+            <div class="cert-badge">ORACLE</div>
+            <h3>Oracle Cloud Infrastructure 2025 Certified DevOps Professional</h3>
+            <p class="cert-meta">Oracle · October 2025</p>
+            <p class="cert-id">Credential ID: 103032660OCF25DOPCP</p>
+            <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=238CB8FC7E15C4B2CFA0BE9408410A03C4DD159614AC587039D04774CBE6BCBE" target="_blank" rel="noopener" class="project-link">
+              Verify certificate
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-orb orb-1" aria-hidden="true"></div>
+          <div class="contact-orb orb-2" aria-hidden="true"></div>
+          <span class="eyebrow light">06 — Contact</span>
+          <h2>Let's build something <span class="accent-light">useful</span> together</h2>
+          <p>
+            I am open to internships, collaborations and data projects.
+            Connect with me on LinkedIn, send me an email, or read my CV.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:shubhamkumar943150@gmail.com" class="btn btn-light">Send an email</a>
+            <a href="https://www.linkedin.com/in/meet-shubhamkr/" target="_blank" rel="noopener" class="btn btn-outline-light">Connect on LinkedIn</a>
+            <a href="https://immortalshubhamportfolio-zf0q4e.freebuff.site/Shubham-Kumar-CV.pdf" target="_blank" rel="noopener" class="btn btn-outline-light">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+              Download CV
+            </a>
+          </div>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/meet-shubhamkr/" target="_blank" rel="noopener">LinkedIn</a>
+            <span>·</span>
+            <a href="https://x.com/MortalShubham" target="_blank" rel="noopener">X (Twitter)</a>
+            <span>·</span>
+            <a href="https://github.com/ImmortalShubham" target="_blank" rel="noopener">GitHub</a>
+            <span>·</span>
+            <a href="mailto:shubhamkumar943150@gmail.com">shubhamkumar943150@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">SK<span>.</span></a>
+      <p>© <span id="year">2026</span> Shubham Kumar · B.Tech CSE (Data Science)</p>
+      <a href="#home" class="to-top" aria-label="Back to top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
